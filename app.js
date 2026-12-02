@@ -26,7 +26,7 @@ let MARTILLERO_INFO = (() => {
 
 const DEFAULT_WEB_TEXTS = {
   announcementActive: true,
-  announcementText: "PRÓXIMO REMATE JUDICIAL: Sede Catamarca Nº 1057 • Salón Colegio de Martilleros. Consultas y edictos vigentes.",
+  announcementText: "GRAN REMATE JUDICIAL: Viernes 4/12 • 09:30 hs. • Terreno 300 m² en Villa Montaña (Pirayuí) • Base $ 14.450.000 • Catamarca Nº 1562, 2º Piso (SUM).",
   announcementLink: "#cronograma",
   heroTitle1: "Subastas Judiciales, Remates Públicos y Operaciones Inmobiliarias",
   heroSubtitle1: "Transparencia, rigor procesal y respaldo institucional en remates dispuestos por los Juzgados Civiles, Comerciales y Laborales de la Ciudad de Corrientes.",
@@ -91,6 +91,43 @@ function getFutureDateISO(daysAhead, hour = 10, minute = 0) {
 }
 
 const DEFAULT_LISTINGS_DATA = [
+  {
+    id: 7,
+    code: "107",
+    slug: "ARCE-107",
+    oficial: true,
+    title: "Terreno Baldío 300 m² - Barrio Villa Montaña (Pirayuí)",
+    address: "Calle 2 entre calles 5 y 3 (hoy calle Bartolomé Hidalgo) • Lote Nº 9, Mz. Nº 25",
+    neighborhood: "Villa Montaña / Paraje Pirayuí",
+    locationId: "pirayui",
+    locationLabel: "Corrientes Capital • Barrio Villa Montaña, Paraje Pirayuí",
+    operationId: "subasta",
+    operationLabel: "Remate Judicial",
+    typeId: "terreno",
+    typeLabel: "Terreno / Lote",
+    currency: "ARS",
+    price: 14450000,
+    priceFormatted: "$ 14.450.000",
+    conditionsSummary: "Al contado y al mejor postor • Seña 10% • Comisión 4%",
+    senaPercent: 10,
+    comisionPercent: 4,
+    selladoPercent: 1.2,
+    ribbon: "Ideal para inversión",
+    ribbonClass: "ribbon-gold",
+    juzgado: "Remate Judicial • Martillero Ángel Alejandro Arce (Mat. S.T.J. Ctes. Nº 383)",
+    expediente: "Consultar autos y edicto con el martillero",
+    totalArea: 300,
+    coveredArea: 0,
+    rooms: "Lote 10x30m",
+    auctionDate: "Viernes 4 de diciembre de 2026 • 09:30 hs. • Catamarca Nº 1562, 2º Piso (SUM)",
+    auctionDateISO: "2026-12-04T09:30:00-03:00",
+    auctionPlace: "Catamarca Nº 1562, 2º Piso, SUM",
+    auctionPlaceShort: "Catamarca 1562",
+    image: "img/remate-villa-montana-flyer.jpg",
+    images: ["img/remate-villa-montana-flyer.jpg"],
+    description: "Bien inmueble: terreno baldío de 300,00 m² (10 m de frente x 30 m de fondo), Lote Nº 9 de la Manzana Nº 25, Barrio Villa Montaña, Paraje Pirayuí, Corrientes Capital. Ubicado en Calle 2 entre calles 5 y 3 (hoy calle Bartolomé Hidalgo). Ideal para inversión.",
+    edicto: "GRAN REMATE JUDICIAL, AL CONTADO Y AL MEJOR POSTOR: El Martillero Judicial Ángel Alejandro Arce (Matrícula S.T.J. Ctes. Nº 383) rematará el viernes 4 de diciembre de 2026 a las 09:30 hs., en calle Catamarca Nº 1562, 2º Piso, Salón de Usos Múltiples (SUM), Corrientes Capital, el bien inmueble terreno baldío identificado como Lote Nº 9, Mz. Nº 25, Barrio Villa Montaña, Paraje Pirayuí (Corrientes Capital), superficie 300,00 m² (10 m de frente x 30 m de fondo), ubicado en Calle 2 entre calles 5 y 3 (hoy calle Bartolomé Hidalgo). BASE: $ 14.450.000,00. Seña 10% y comisión 4%, en efectivo o transferencia al instante. Informes: 03794-15532991 (de 17 a 20 hs.) • alearce70@yahoo.com.ar"
+  },
   {
     id: 1,
     code: "101",
@@ -334,7 +371,13 @@ function loadListingsFromStorage() {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved) {
       const parsed = JSON.parse(saved);
-      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        // Las publicaciones oficiales nuevas se suman aunque el navegador tenga datos guardados
+        const oficiales = DEFAULT_LISTINGS_DATA.filter(
+          (d) => d.oficial && !parsed.some((p) => p.id === d.id || p.slug === d.slug)
+        );
+        return [...JSON.parse(JSON.stringify(oficiales)), ...parsed];
+      }
     }
   } catch (e) {
     console.warn("No se pudo leer localStorage:", e);
@@ -434,7 +477,7 @@ function renderListings(items) {
       const coveredText =
         item.coveredArea > 0
           ? `<div class="item" title="Superficie Cubierta"><i class="fa-solid fa-house"></i><span>${item.coveredArea} m² cub.</span></div>`
-          : `<div class="item" title="Sede"><i class="fa-solid fa-building-columns"></i><span>Catamarca 1057</span></div>`;
+          : `<div class="item" title="Sede"><i class="fa-solid fa-building-columns"></i><span>${item.auctionPlaceShort || "Catamarca 1057"}</span></div>`;
 
       const countdownStr = item.auctionDateISO ? formatCountdown(item.auctionDateISO) : null;
 
@@ -537,7 +580,7 @@ function renderUpcomingSchedule() {
         `Subasta Judicial (${item.slug}): ${item.title}`
       )}&dates=${gcalStart}/${gcalEnd}&details=${encodeURIComponent(
         `${item.edicto}\nMartillero: Ángel Alejandro Arce (Mat. STJ Nº 383)`
-      )}&location=${encodeURIComponent("Catamarca 1057, Corrientes, Argentina")}`;
+      )}&location=${encodeURIComponent(`${item.auctionPlace || "Catamarca 1057"}, Corrientes, Argentina`)}`;
 
       return `
         <div class="col-lg-6">
@@ -557,7 +600,7 @@ function renderUpcomingSchedule() {
                   <i class="fa-solid fa-gavel text-primary me-1"></i>${item.juzgado}
                 </div>
                 <div class="small text-dark fw-semibold">
-                  <i class="fa-regular fa-clock text-warning me-1"></i>Horario: ${timeStr} • <i class="fa-solid fa-location-dot text-danger ms-1 me-1"></i>Catamarca Nº 1057
+                  <i class="fa-regular fa-clock text-warning me-1"></i>Horario: ${timeStr} • <i class="fa-solid fa-location-dot text-danger ms-1 me-1"></i>${item.auctionPlace || "Catamarca Nº 1057"}
                 </div>
               </div>
             </div>
