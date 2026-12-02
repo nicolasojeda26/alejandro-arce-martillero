@@ -127,235 +127,6 @@ const DEFAULT_LISTINGS_DATA = [
     images: ["img/remate-villa-montana-flyer.jpg"],
     description: "Bien inmueble: terreno baldío de 300,00 m² (10 m de frente x 30 m de fondo), Lote Nº 9 de la Manzana Nº 25, Barrio Villa Montaña, Paraje Pirayuí, Corrientes Capital. Ubicado en Calle 2 entre calles 5 y 3 (hoy calle Bartolomé Hidalgo). Ideal para inversión.",
     edicto: "GRAN REMATE JUDICIAL, AL CONTADO Y AL MEJOR POSTOR: El Martillero Judicial Ángel Alejandro Arce (Matrícula S.T.J. Ctes. Nº 383) rematará el viernes 4 de diciembre de 2026 a las 09:30 hs., en calle Catamarca Nº 1562, 2º Piso, Salón de Usos Múltiples (SUM), Corrientes Capital, el bien inmueble terreno baldío identificado como Lote Nº 9, Mz. Nº 25, Barrio Villa Montaña, Paraje Pirayuí (Corrientes Capital), superficie 300,00 m² (10 m de frente x 30 m de fondo), ubicado en Calle 2 entre calles 5 y 3 (hoy calle Bartolomé Hidalgo). BASE: $ 14.450.000,00. Seña 10% y comisión 4%, en efectivo o transferencia al instante. Informes: 03794-15532991 (de 17 a 20 hs.) • alearce70@yahoo.com.ar"
-  },
-  {
-    id: 1,
-    code: "101",
-    slug: "ARCE-101",
-    title: "Inmueble Urbano en Ejecución Hipotecaria - Zona Centro",
-    address: "San Lorenzo Nº 1140",
-    neighborhood: "Centro",
-    locationId: "centro",
-    locationLabel: "Corrientes Capital • Barrio Centro",
-    operationId: "subasta",
-    operationLabel: "Subasta Judicial",
-    typeId: "inmueble",
-    typeLabel: "Inmueble Urbano",
-    currency: "ARS",
-    price: 48500000,
-    priceFormatted: "$ 48.500.000",
-    conditionsSummary: "Base reducida • Seña 10% en el acto • Comisión 3%",
-    senaPercent: 10,
-    comisionPercent: 3,
-    selladoPercent: 1.2,
-    ribbon: "Subasta Judicial",
-    ribbonClass: "",
-    juzgado: "Juzgado Civil y Comercial Nº 9 - Corrientes",
-    expediente: "Expte. Nº 184.520 - Ejecución Hipotecaria",
-    totalArea: 285,
-    coveredArea: 210,
-    rooms: "5 Ambientes",
-    auctionDate: "Sede Catamarca Nº 1057 • 10:00 hs.",
-    auctionDateISO: getFutureDateISO(6, 10, 0),
-    image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Importante propiedad edificada sobre lote propio en pleno radio céntrico de la Ciudad de Corrientes. Cuenta con salón al frente, dependencias, patio interno y todos los servicios conectados.",
-    edicto: "EDICTO JUDICIAL: Por disposición del Juzgado Civil y Comercial Nº 9 de la Primera Circunscripción Judicial de la Provincia de Corrientes, se hace saber por tres (3) días que el Martillero Judicial Ángel Alejandro Arce (Mat. S.T.J. Ctes. Nº 383) procederá a la venta en pública subasta del inmueble urbano sito en el radio céntrico de esta ciudad. Acto de remate en calle Catamarca Nº 1057 (Sede del Colegio Público de Martilleros y Corredores de Corrientes). En el acto el comprador abonará el 10% de seña y el 3% de comisión de ley más gastos. Informes al Cel. 0379-154532991 o al correo alearce70@yahoo.com.ar."
-  },
-  {
-    id: 2,
-    code: "102",
-    slug: "ARCE-102",
-    title: "Lote de Vehículos Utilitarios y Chasis - Quiebra Comercial",
-    address: "Exhibición en Depósito Judicial • Ruta Nac. 12",
-    neighborhood: "Zona Ruta 12",
-    locationId: "ruta12",
-    locationLabel: "Corrientes Capital • Corredor Ruta 12",
-    operationId: "quiebra",
-    operationLabel: "Remate por Quiebra",
-    typeId: "vehiculo",
-    typeLabel: "Vehículos y Rodados",
-    currency: "ARS",
-    price: 14200000,
-    priceFormatted: "$ 14.200.000",
-    conditionsSummary: "Sin Base / Al Mejor Postor • Seña 30% • Comisión 10%",
-    senaPercent: 30,
-    comisionPercent: 10,
-    selladoPercent: 1.0,
-    ribbon: "Sin Base",
-    ribbonClass: "ribbon-gold",
-    juzgado: "Juzgado Civil y Comercial Nº 9 (Concursos y Quiebras)",
-    expediente: "Ref. Autos: Distribuidora Ariel S.R.L. / Agroleg S.A.",
-    totalArea: 0,
-    coveredArea: 0,
-    rooms: "Lote Rodados",
-    auctionDate: "Subasta Presencial • Catamarca 1057 • 11:00 hs.",
-    auctionDateISO: getFutureDateISO(11, 11, 0),
-    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Subasta pública de unidades utilitarias, chasis con cabina y rodados afectados a proceso concursal y liquidación judicial. Venta en el estado en que se encuentran y exhiben.",
-    edicto: "EDICTO DE QUIEBRA: Por orden del Juzgado Civil y Comercial con competencia en Concursos y Quiebras de la Ciudad de Corrientes, el Martillero Judicial Ángel Alejandro Arce (Mat. S.T.J. Nº 383) rematará al mejor postor unidades automotores y utilitarios pertenecientes al activo falencial. Entrega sujeta a aprobación judicial. Consultas y visitas previas al Tel. 0379-154532991."
-  },
-  {
-    id: 3,
-    code: "103",
-    slug: "ARCE-103",
-    title: "Departamento 3 Dormitorios con Balcón Vista al Río",
-    address: "Av. Costanera Gral. San Martín Nº 980",
-    neighborhood: "Costanera / Camba Cuá",
-    locationId: "cambacua",
-    locationLabel: "Corrientes Capital • Camba Cuá",
-    operationId: "venta",
-    operationLabel: "Venta Directa",
-    typeId: "departamento",
-    typeLabel: "Departamento",
-    currency: "USD",
-    price: 135000,
-    priceFormatted: "USD 135.000",
-    conditionsSummary: "Título perfecto • Apto escritura inmediata • Cochera incluida",
-    senaPercent: 10,
-    comisionPercent: 3,
-    selladoPercent: 1.2,
-    ribbon: "Destacado",
-    ribbonClass: "ribbon-navy",
-    juzgado: "Operación Particular Certificada",
-    expediente: "Tasación y Corretaje Profesional",
-    totalArea: 128,
-    coveredArea: 112,
-    rooms: "4 Ambientes",
-    auctionDate: "Disponible para visitas coordinadas",
-    auctionDateISO: null,
-    image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Excelente piso frente al Parque Camba Cuá y Costanera de Corrientes. Amplio estar comedor, balcón terraza corrido, 3 dormitorios (1 en suite), cocina equipada y cochera cubierta.",
-    edicto: "OPERACIÓN INMOBILIARIA: Inmueble seleccionado con documentación verificada por el Martillero Público y Judicial Ángel Alejandro Arce. Asesoramiento integral jurídico-notarial y tasación oficial."
-  },
-  {
-    id: 4,
-    code: "104",
-    slug: "ARCE-104",
-    title: "Maquinaria Industrial, Herramientas y Equipamiento Comercial",
-    address: "Catamarca Nº 1057 (Lugar de Subasta)",
-    neighborhood: "Libertad / Centro",
-    locationId: "libertad",
-    locationLabel: "Corrientes Capital • Barrio Libertad",
-    operationId: "quiebra",
-    operationLabel: "Remate Judicial",
-    typeId: "maquinaria",
-    typeLabel: "Maquinarias y Bienes Muebles",
-    currency: "ARS",
-    price: 3800000,
-    priceFormatted: "$ 3.800.000",
-    conditionsSummary: "Venta por lotes • Pago de contado en el acto • Comisión 10%",
-    senaPercent: 100,
-    comisionPercent: 10,
-    selladoPercent: 0.6,
-    ribbon: "Subasta de Lotes",
-    ribbonClass: "",
-    juzgado: "Juzgado Laboral Nº 4 / Civil y Comercial Nº 8",
-    expediente: "Ejecución Laboral y Liquidación (Ref. Serviclean S.R.L.)",
-    totalArea: 0,
-    coveredArea: 0,
-    rooms: "18 Lotes",
-    auctionDate: "Sede Colegio de Martilleros • 09:30 hs.",
-    auctionDateISO: getFutureDateISO(16, 9, 30),
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Subasta judicial de equipamiento industrial, máquinas de limpieza profesional, estanterías metálicas, mobiliario de oficina y herramientas de taller en lotes individuales.",
-    edicto: "EDICTO JUDICIAL: El Martillero Judicial Ángel Alejandro Arce (Matrícula S.T.J. Ctes. Nº 383) comunica que en la sede del Colegio Público de Martilleros y Corredores (Catamarca Nº 1057, Corrientes) se procederá al remate público de bienes muebles, maquinarias y equipamiento comercial. Informes: Cel. 0379-154532991."
-  },
-  {
-    id: 5,
-    code: "105",
-    slug: "ARCE-105",
-    title: "Terreno Esquina Comercial sobre Avenida Principal",
-    address: "Av. 3 de Abril esq. Chaco",
-    neighborhood: "Ferré / 3 de Abril",
-    locationId: "3deabril",
-    locationLabel: "Corrientes Capital • Corredor Av. 3 de Abril",
-    operationId: "subasta",
-    operationLabel: "Subasta Judicial",
-    typeId: "terreno",
-    typeLabel: "Terreno / Lote",
-    currency: "ARS",
-    price: 62000000,
-    priceFormatted: "$ 62.000.000",
-    conditionsSummary: "Base Judicial Fijada • Seña 10% • Comisión 3%",
-    senaPercent: 10,
-    comisionPercent: 3,
-    selladoPercent: 1.2,
-    ribbon: "Oportunidad Inversión",
-    ribbonClass: "ribbon-gold",
-    juzgado: "Juzgado Civil y Comercial Nº 8 - Corrientes",
-    expediente: "Expte. Nº 162.890 - División de Condominio",
-    totalArea: 450,
-    coveredArea: 85,
-    rooms: "Lote 15x30m",
-    auctionDate: "Sede Catamarca Nº 1057 • 10:30 hs.",
-    auctionDateISO: getFutureDateISO(22, 10, 30),
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Fracción de terreno en esquina estratégica con alto tránsito vehicular y excelente FOT para desarrollo en altura o salón de exposición comercial en Corrientes Capital.",
-    edicto: "EDICTO JUDICIAL: Subasta ordenada en autos sobre División de Condominio por ante el Juzgado Civil y Comercial de Corrientes Capital. Martillero designado: Ángel Alejandro Arce (Mat. S.T.J. Nº 383). Consultas de títulos y planos en escritorio de calle Catamarca Nº 1057."
-  },
-  {
-    id: 6,
-    code: "106",
-    slug: "ARCE-106",
-    title: "Casa Quinta Familiar con Parque y Piscina en Santa Ana",
-    address: "Calle Pública s/n - Acceso pavimentado",
-    neighborhood: "Santa Ana / Perichón",
-    locationId: "santaana",
-    locationLabel: "Gran Corrientes • Santa Ana de los Guácaras",
-    operationId: "venta",
-    operationLabel: "Venta Directa",
-    typeId: "inmueble",
-    typeLabel: "Casa Quinta",
-    currency: "USD",
-    price: 98000,
-    priceFormatted: "USD 98.000",
-    conditionsSummary: "Escritura inmediata • Terreno parquizado de 1.200 m²",
-    senaPercent: 10,
-    comisionPercent: 3,
-    selladoPercent: 1.2,
-    ribbon: "Venta Directa",
-    ribbonClass: "ribbon-navy",
-    juzgado: "Gestión Inmobiliaria Directa",
-    expediente: "Tasación Oficial verificada",
-    totalArea: 1200,
-    coveredArea: 165,
-    rooms: "4 Ambientes",
-    auctionDate: "Visitas con entrevista previa",
-    auctionDateISO: null,
-    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80",
-    images: [
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
-    ],
-    description: "Hermosa residencia de fin de semana o vivienda permanente a minutos de la Ciudad de Corrientes. Galería con quincho y parrilla, piscina de material, 3 dormitorios y amplio parque arbolado.",
-    edicto: "GESTIÓN PROFESIONAL: Propiedad tasada y comercializada bajo supervisión del Martillero Ángel Alejandro Arce. Consulte financiación o permuta menor valor."
   }
 ];
 
@@ -370,8 +141,11 @@ function loadListingsFromStorage() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved) {
-      const parsed = JSON.parse(saved);
+      let parsed = JSON.parse(saved);
       if (Array.isArray(parsed) && parsed.length > 0) {
+        // Quitar las publicaciones de demostración (ARCE-101 a ARCE-106) guardadas en navegadores viejos
+        const DEMO_SLUGS = ["ARCE-101", "ARCE-102", "ARCE-103", "ARCE-104", "ARCE-105", "ARCE-106"];
+        parsed = parsed.filter((p) => !DEMO_SLUGS.includes(p.slug));
         // Las publicaciones oficiales nuevas se suman aunque el navegador tenga datos guardados
         const oficiales = DEFAULT_LISTINGS_DATA.filter(
           (d) => d.oficial && !parsed.some((p) => p.id === d.id || p.slug === d.slug)
@@ -1109,7 +883,7 @@ function setupHeaderCodeSearch() {
         openDetailModal(found.id);
         codeInput.value = "";
       } else {
-        showToast(`No se encontró el código "${codeInput.value}". Pruebe del 101 al 106.`);
+        showToast(`No se encontró el código "${codeInput.value}". Verifique el código del aviso.`);
       }
     });
   }
@@ -1842,7 +1616,7 @@ function deleteAdminItem(id) {
 }
 
 function resetDefaultCatalog() {
-  if (!confirm("¿Restaurar las 6 publicaciones originales de demostración en Catamarca Nº 1057?")) return;
+  if (!confirm("¿Restaurar las publicaciones originales del sitio?")) return;
   localStorage.removeItem(STORAGE_KEY);
   LISTINGS_DATA = JSON.parse(JSON.stringify(DEFAULT_LISTINGS_DATA));
   renderListings(LISTINGS_DATA);
@@ -2258,7 +2032,7 @@ function importBackupJSON() {
 function factoryResetAll() {
   if (
     !confirm(
-      "¿Está seguro de restablecer TODO a los valores de fábrica?\n\nSe restablecerán las 6 propiedades originales, los datos oficiales del Martillero Arce (Catamarca Nº 1057), la clave arce383 y los textos institucionales."
+      "¿Está seguro de restablecer TODO a los valores de fábrica?\n\nSe restablecerán las publicaciones originales, los datos oficiales del Martillero Arce (Catamarca Nº 1057), la clave arce383 y los textos institucionales."
     )
   )
     return;
